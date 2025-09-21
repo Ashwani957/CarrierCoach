@@ -56,7 +56,7 @@ useEffect(()=>{
 
 {/* for video or demo tags  */}
         <div className="mt-[10px] space-x-4">
-          <Link href="#deshobaord">
+          <Link href="/dashboard">
           {/* <Button size="lg" className="px-8" variant="outline">Get Started </Button> */}
               <Button size="lg" className=" text-white  bg-gray-600 px-8"  variant="outline" >Get Started </Button>
 
@@ -64,7 +64,7 @@ useEffect(()=>{
 
           {/* for Demo video  */}
  <Link href="#demovideo">
-          <Button size="lg" className="px-8" variant="outline">Get Started </Button>
+          <Button size="lg" className="px-8" variant="outline">Watch Demo </Button>
           </Link>
 
         </div>

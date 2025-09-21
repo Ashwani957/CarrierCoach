@@ -10,6 +10,8 @@ const useFetch = (cb) => {
     setError(null);
 
     try {
+      // Here we call the function cb(getResume())
+      // saveResume()
       const response = await cb(...args);
       setData(response);
       setError(null);

@@ -8,7 +8,7 @@ const isProtectedRoute = createRouteMatcher([
   // after this everything is protected routes
   "/dashboard(.*)",
   "/resume(.*)",
-  "interview(.*)",
+  "/interview(.*)",
   "/ai-cover-letter(.*)",
   "/onboarding(.*)",
 ]);

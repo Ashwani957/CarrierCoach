@@ -64,13 +64,13 @@ const Headers = async() => {
         <Link href={"/ai-cover-letter"}  className="flex items-center gap-2">
         <PenBox className="h-4 w-4"/>
          
-            <span>Build Resume </span>
+            <span>Ai-CoverLetter </span>
         </Link>
     </DropdownMenuItem>
      <DropdownMenuItem>
         <Link href={"/interview"}  className="flex items-center gap-2">
         <GraduationCapIcon/>
-            <span className="text-white">Build Resume </span>
+            <span className="text-white">Intervie Pre </span>
         </Link>
     </DropdownMenuItem>
     

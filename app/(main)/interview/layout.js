@@ -1,0 +1,17 @@
+import React from 'react'
+import { Suspense } from 'react'
+import {BarLoader} from "react-spinners"
+const layout = ({children}) => {
+  return (
+    <div className="px-5">
+       
+{/* Suspense are used for the loading or it is a react component  */}
+     <Suspense fallback={<BarLoader className="mt-4" width={"100%"} color="gray"/>}>
+         {children}
+     </Suspense>
+     {/* {children} */}
+    </div>
+  )
+}
+
+export default layout

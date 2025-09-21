@@ -1,8 +1,8 @@
 Notes: 
 # Auth 
 auth() is the function that is provide by the cleark which contain the userId , userLogin information 
-
-
+  
+ 
 #auth will return the someuseful data like userId , redirectSignIn --> A Helper function that can send the user to sign-in page if they are not authenticated
 
 # NextResponse 
@@ -132,3 +132,19 @@ It is the custom helper function that :
                 }
 
 1. we use this because we do not check it manullly the lenght of the password or the type of the password or email etc 
+
+
+# Suspense 
+1.Suspense is a React component that lets you “wait” for some code or data to load before rendering part of your UI.
+2.It helps you show a fallback UI (like a loader or spinner) while something is loading.
+
+
+
+# In lib/inngest/function.js where  we use the step.ai.wrap()\
+1.step.ai.wrap() is a helper function that i provided by the inggest which help us to call the ai models that we use inside our project like open ai , gemini 
+2.we use because we do not neet to manually handle the api like Api erros  , Retries , Loggin , Instrumentation  all this is handle by the step.ai.wrap() automatically 
+
+
+# Revalidation in the next js 
+1.Revalidation means Tell Next.js to throw away the cached/static data for a page or API route and fetch fresh data next time it’s requested.
+2.Revalidation refreshes the cached/static data, not that it always ignores cache every time.

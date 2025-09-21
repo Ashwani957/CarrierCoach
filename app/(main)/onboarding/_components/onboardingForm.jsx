@@ -1,6 +1,4 @@
 'use client'
-
-
 import React from 'react'
 import {useForm} from "react-hook-form"
 // import { onboardingSchema } from '../app/lib/schema'
@@ -197,7 +195,7 @@ router.push("/dashboard")
               <Label htmlFor="skills">Skills</Label>
               <Input
                 id="skills"
-                placeholder="e.g., Python, JavaScript, Project Management"
+                placeholder="e.g., Python, JavaScript, Project Management,HealthCare "
                 {...register("skills")}
               />
               <p className="text-sm text-muted-foreground">
@@ -224,7 +222,7 @@ router.push("/dashboard")
      {
       errors.bio && (
         <p className="text-sm text-red-500"> 
-        {errors.experience.message}
+        {errors.bio.message}
         </p>
       )
      }
